@@ -9,6 +9,24 @@
 # print(num[0:8:2])
 # print("reverse slicing",num[::-3])
 #pritn("weekends",sales[::7])
-a = [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30]
- 
-print(a[0:30:6])
+
+sales = [
+    100, 200, 150, 180, 220, 300, 350,
+    120, 160, 190, 210, 230, 400, 450,
+    130, 170, 200, 240, 250, 380, 420,
+    140, 180, 210, 260, 270, 410, 460,
+    150, 190
+]
+
+weekday_sales = (
+    sales[0::7] +
+    sales[1::7] +
+    sales[2::7] +
+    sales[3::7] +
+    sales[4::7]
+)
+
+weekend_sales = sales[5::7] + sales[6::7]
+
+print("Weekday sales:", weekday_sales)
+print("Weekend sales:", weekend_sales)
